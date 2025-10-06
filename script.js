@@ -1,0 +1,3 @@
+function shekretngani() {
+	alert("ngutom!!!");
+}

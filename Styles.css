@@ -1,0 +1,37 @@
+body {
+	background-color: #7C2C82;
+	font-family:Arial, sans-serif;
+
+}
+
+h1 {
+	color: blue;
+	text-align: center;
+}
+
+h4{
+	text-align: center;
+	
+}
+
+body {
+	background -color: lightpink;
+}
+
+div {
+	display: flex;
+	background-color: pink;
+	width: 1000px;
+	margin: 0 auto;
+	padding: 20px;
+	border-radius: 12px;
+}
+
+button {
+	display: block;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 40px;
+	background-color: #00B0F0;
+	cursor: pointer;
+}
